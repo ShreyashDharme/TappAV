@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TappAV - Premium Audio & Visual Store</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#f4f6f9;
+  color:#111;
+}
+
+/* HEADER */
+header{
+  background:#000;
+  color:#fff;
+  padding:20px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:24px;
+  font-weight:700;
+}
+
+.shop-btn{
+  background:#e30613;
+  padding:10px 20px;
+  color:#fff;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:80px 20px;
+  background:#111;
+  color:#fff;
+}
+
+.hero h1{
+  font-size:42px;
+  margin-bottom:15px;
+}
+
+.hero p{
+  font-size:18px;
+  opacity:0.8;
+}
+
+/* PRODUCTS */
+.products{
+  padding:60px;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:40px;
+}
+
+.product-card{
+  width:300px;
+  background:#fff;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.08);
+  position:relative;
+  text-align:center;
+  transition:0.3s;
+}
+
+.product-card:hover{
+  transform:translateY(-5px);
+}
+
+.product-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:8px;
+}
+
+/* OFFER BADGE */
+.offer-badge{
+  position:absolute;
+  top:15px;
+  left:15px;
+  background:#e30613;
+  color:#fff;
+  padding:5px 10px;
+  font-size:13px;
+  font-weight:700;
+  border-radius:4px;
+}
+
+.product-card h3{
+  margin-top:15px;
+  font-size:20px;
+}
+
+.rating{
+  color:gold;
+  margin:8px 0;
+}
+
+.old-price{
+  text-decoration:line-through;
+  color:#777;
+}
+
+.new-price{
+  font-size:22px;
+  color:#e30613;
+  font-weight:700;
+  margin:5px 0;
+}
+
+.offer-text{
+  color:#e30613;
+  font-size:14px;
+  margin-bottom:10px;
+}
+
+button{
+  padding:10px 20px;
+  background:#000;
+  color:#fff;
+  border:none;
+  cursor:pointer;
+  font-weight:600;
+}
+
+button:hover{
+  background:#e30613;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .products{
+    padding:30px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">TappAV</div>
+  <a href="#" class="shop-btn">Shop Now</a>
+</header>
+
+<section class="hero">
+  <h1>Premium Audio & Visual Experience</h1>
+  <p>Discover Projectors, Headphones & Speakers at Exclusive Prices</p>
+</section>
+
+<section class="products">
+
+  <!-- PROJECTOR -->
+  <div class="product-card">
+    <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3" alt="Projector">
+    <div class="offer-badge">20% OFF</div>
+    <h3>Epson Home Cinema 3800</h3>
+    <div class="rating">★★★★★ (128 Reviews)</div>
+    <div class="old-price">₹1,87,499</div>
+    <div class="new-price">₹1,49,999</div>
+    <p class="offer-text">Limited Offer • Free Shipping</p>
+    <button>Shop Now</button>
+  </div>
+
+  <!-- HEADPHONE -->
+  <div class="product-card">
+    <img src="https://images.unsplash.com/photo-1518441902110-68ff3e9c6c4f" alt="Headphone">
+    <div class="offer-badge">15% OFF</div>
+    <h3>Sony WH-1000XM5</h3>
+    <div class="rating">★★★★★ (342 Reviews)</div>
+    <div class="old-price">₹29,990</div>
+    <div class="new-price">₹25,490</div>
+    <p class="offer-text">Festival Deal • Free Carry Case</p>
+    <button>Shop Now</button>
+  </div>
+
+  <!-- SPEAKER -->
+  <div class="product-card">
+    <img src="https://images.unsplash.com/photo-1589003077984-894e133dabab" alt="Speaker">
+    <div class="offer-badge">25% OFF</div>
+    <h3>JBL Flip 6 Portable Speaker</h3>
+    <div class="rating">★★★★☆ (198 Reviews)</div>
+    <div class="old-price">₹11,999</div>
+    <div class="new-price">₹8,999</div>
+    <p class="offer-text">Special Sale • Extra 1 Year Warranty</p>
+    <button>Shop Now</button>
+  </div>
+
+</section>
+
+</body>
+</html>
+
